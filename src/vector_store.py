@@ -14,6 +14,8 @@ import gradio as gr
 
 load_dotenv()
 
+google_key = os.getenv("GOOGLE_API_KEY")
+
 embeddings = HuggingFaceEmbeddings(model_name="all-MiniLM-L6-v2")
 # embeddings = HuggingFaceEmbeddings(
 #     model_name="./my_models/all-MiniLM-L6-v2", 

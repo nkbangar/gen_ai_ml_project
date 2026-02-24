@@ -20,6 +20,8 @@ memory = MemorySaver()
 import gradio as gr
 import pandas as pd
 
+google_key = os.getenv("GOOGLE_API_KEY")
+
 st.title("Chat with your documents")
 st.markdown("Ask questions about the uploaded content")
 # embedding_model = GoogleGenerativeAIEmbeddings(model="models/gemini-embedding-001")
