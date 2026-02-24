@@ -86,4 +86,4 @@ with gr.Blocks(title="Capstone Project", theme=gr.themes.Soft()) as demo:
                 queue=False
             )
             demo.load(show_all_data, outputs=[status, chunks_table])
-demo.launch()
+demo.launch(share=True)
