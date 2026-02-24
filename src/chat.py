@@ -39,7 +39,7 @@ llm = ChatGoogleGenerativeAI(
 #     model_name="./my_models/all-MiniLM-L6-v2", 
 #     model_kwargs={"local_files_only": True},
 # )
-embeddings = HuggingFaceEmbeddings(model_name="all-MiniLM-L6-v2")
+embedding_model = HuggingFaceEmbeddings(model_name="all-MiniLM-L6-v2")
 
 VECTOR_STORE_DIR = "chroma_store"
 vectorstore = Chroma(persist_directory=VECTOR_STORE_DIR, embedding_function=embedding_model)
