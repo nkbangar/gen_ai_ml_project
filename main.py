@@ -58,7 +58,7 @@ with gr.Blocks(title="Capstone Project", theme=gr.themes.Soft()) as demo:
             chatbot = gr.Chatbot(
                 height=520,
                 show_label=False,
-                avatar_images=(None, "\U0001F9E0")
+                avatar_images=("avatars/user.png", "avatars/bot.png")
             )
 
             msg_box = gr.Textbox(

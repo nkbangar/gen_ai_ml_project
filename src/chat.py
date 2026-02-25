@@ -56,7 +56,7 @@ def retrieve_agent(state: AgentState):
     """Retriever agent that retrieve the information from vector store"""
     question = state["messages"][-1].content
     docs = retriever.invoke(question)
-    print("retrive:", docs)
+    # print("retrive:", docs)
     # Return the response and route to writer
     return {
         "retriever_data": docs,
@@ -67,7 +67,7 @@ def generate_response_agent(state: AgentState):
     """Generate response agent that generate the response using LLM on given prompt """
     question = state["messages"][-1].content
     retriever = state.get("retriever_data")
-    print("retriever in genrated response:", retriever)
+    # print("retriever in genrated response:", retriever)
 
     docs = state.get("retriever_data")
 
@@ -109,7 +109,7 @@ def generate_response_agent(state: AgentState):
 
     final_response = chain.invoke({"context": context, "question": question}) 
     
-    print("final_response ------------------------------:", final_response)
+    # print("final_response ------------------------------:", final_response)
     # Return the response and route to writer
     return {
         "final_response": final_response,

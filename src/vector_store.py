@@ -33,7 +33,7 @@ else:
     vectorstore = Chroma(persist_directory=VECTOR_STORE_DIR, embedding_function=embeddings)
 
 def upload_document(file):
-    print("Received:", type(file), repr(file))
+    # print("Received:", type(file), repr(file))
     temp_file_path = f"temp_{file.name}"
     with open(file, "rb") as f:
         # f.write(file.getbuffer())
