@@ -23,7 +23,7 @@ with gr.Blocks(title="Capstone Project", theme=gr.themes.Soft()) as demo:
 
             file_input = gr.File(
                 label="Upload a document",
-                file_types=[".pdf", ".csv", ".txt", ".xls", ".xlsx"]
+                file_types=[".pdf", ".csv", ".txt", ".xls", ".xlsx", ".doc", ".docx"]
             )
 
             upload_btn = gr.Button("Upload", variant="primary")
