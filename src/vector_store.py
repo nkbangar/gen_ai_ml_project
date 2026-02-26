@@ -16,11 +16,11 @@ load_dotenv()
 
 google_key = os.getenv("GOOGLE_API_KEY")
 
-embeddings = HuggingFaceEmbeddings(model_name="all-MiniLM-L6-v2")
-# embeddings = HuggingFaceEmbeddings(
-#     model_name="./my_models/all-MiniLM-L6-v2", 
-#     model_kwargs={"local_files_only": True},
-# )
+# embeddings = HuggingFaceEmbeddings(model_name="all-MiniLM-L6-v2")
+embeddings = HuggingFaceEmbeddings(
+    model_name="./my_models/all-MiniLM-L6-v2", 
+    model_kwargs={"local_files_only": True},
+)
 # embedding_model = GoogleGenerativeAIEmbeddings(model="models/gemini-embedding-001")
 # embedding_model = OpenAIEmbeddings(model="text-embedding-3-large")
 # Create or load Chroma vector store
